@@ -1,0 +1,1306 @@
+{
+  "response": {
+    "data": [
+      {
+        "period": "2026-01-05",
+        "value": 3346.275286157857,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-12-29",
+        "value": 3331.0829511671313,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-12-22",
+        "value": 3665.409404982096,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-12-15",
+        "value": 3482.4163497357317,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-12-08",
+        "value": 3636.337538534869,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-12-01",
+        "value": 3443.6120809843865,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-11-24",
+        "value": 3574.3856779210514,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-11-17",
+        "value": 3572.5455955637494,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-11-10",
+        "value": 3597.435753689298,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-11-03",
+        "value": 3737.652801434702,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-10-27",
+        "value": 3719.755706988901,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-10-20",
+        "value": 3663.122048523502,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-10-13",
+        "value": 3444.245621106724,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-10-06",
+        "value": 3474.907480683178,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-09-29",
+        "value": 3450.7730584925225,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-09-22",
+        "value": 3677.6576582723264,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-09-15",
+        "value": 3743.9767359049583,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-09-08",
+        "value": 3560.6215243688507,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-09-01",
+        "value": 3781.308990048447,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-08-25",
+        "value": 3590.812640845593,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-08-18",
+        "value": 3543.2202281105556,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-08-11",
+        "value": 3832.382601366395,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-08-04",
+        "value": 3605.30567545116,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-07-28",
+        "value": 3738.962817016417,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-07-21",
+        "value": 3575.00970797362,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-07-14",
+        "value": 3549.7688932096867,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-07-07",
+        "value": 3672.236448285888,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-06-30",
+        "value": 3594.032292188775,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-06-23",
+        "value": 3817.741693787588,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-06-16",
+        "value": 3625.3521626067823,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-06-09",
+        "value": 3976.779892177613,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-06-02",
+        "value": 3924.497012441626,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-05-26",
+        "value": 3747.5181907609112,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-05-19",
+        "value": 3831.662103030872,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-05-12",
+        "value": 3653.4805512160983,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-05-05",
+        "value": 3671.360532223024,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-04-28",
+        "value": 3674.571510004546,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-04-21",
+        "value": 3716.8982268941686,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-04-14",
+        "value": 3985.3952960002225,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-04-07",
+        "value": 4049.885875816904,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-03-31",
+        "value": 4058.1646383708708,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-03-24",
+        "value": 4034.2821187236873,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-03-17",
+        "value": 4010.007754741391,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-03-10",
+        "value": 3891.6875912817345,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-03-03",
+        "value": 3999.046829080308,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-02-24",
+        "value": 3868.9663000002956,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-02-17",
+        "value": 3943.813659022641,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-02-10",
+        "value": 4095.399315552892,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-02-03",
+        "value": 4077.9248479816415,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-01-27",
+        "value": 3866.1043191952826,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-01-20",
+        "value": 3841.8069163786827,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-01-13",
+        "value": 4009.731665812193,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2025-01-06",
+        "value": 3430.2779792720353,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-12-30",
+        "value": 3534.6353538215035,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-12-23",
+        "value": 3341.392354092487,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-12-16",
+        "value": 3589.806228541401,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-12-09",
+        "value": 3658.9476612281146,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-12-02",
+        "value": 3374.216970330729,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-11-25",
+        "value": 3696.8396420742783,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-11-18",
+        "value": 3460.174571579374,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-11-11",
+        "value": 3719.6285265081415,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-11-04",
+        "value": 3604.094041159135,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-10-28",
+        "value": 3553.469194189292,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-10-21",
+        "value": 3593.841236373545,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-10-14",
+        "value": 3503.4299068172,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-10-07",
+        "value": 3774.4356181863227,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-09-30",
+        "value": 3479.901361275769,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-09-23",
+        "value": 3790.289266821305,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-09-16",
+        "value": 3691.4011731228866,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-09-09",
+        "value": 3645.827894369399,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-09-02",
+        "value": 3817.2669881023076,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-08-26",
+        "value": 3771.1973097163423,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-08-19",
+        "value": 3537.176808501534,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-08-12",
+        "value": 3529.8456267830597,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-08-05",
+        "value": 3655.8101133548826,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-07-29",
+        "value": 3856.487762832462,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-07-22",
+        "value": 3911.310908593066,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-07-15",
+        "value": 3591.906513070995,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-07-08",
+        "value": 3737.2028657634933,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-07-01",
+        "value": 3903.467818080234,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-06-24",
+        "value": 3725.3194303201926,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-06-17",
+        "value": 3677.248563541263,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-06-10",
+        "value": 3606.8964055018178,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-06-03",
+        "value": 3855.436254375225,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-05-27",
+        "value": 3913.3718651811946,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-05-20",
+        "value": 3702.4532386625037,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-05-13",
+        "value": 3854.021948897452,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-05-06",
+        "value": 3926.0819682352553,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-04-29",
+        "value": 3944.2916850574406,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-04-22",
+        "value": 3891.956583124739,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-04-15",
+        "value": 4009.672781721134,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-04-08",
+        "value": 3728.9087451938703,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-04-01",
+        "value": 3756.9745523146166,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-03-25",
+        "value": 3756.2383412274485,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-03-18",
+        "value": 3880.322710516289,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-03-11",
+        "value": 3928.807363788616,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-03-04",
+        "value": 3833.968443705598,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-02-26",
+        "value": 4046.5259278432186,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-02-19",
+        "value": 3947.359898195244,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-02-12",
+        "value": 3979.9484864086044,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-02-05",
+        "value": 4081.643382844551,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-01-29",
+        "value": 3976.9942138743613,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-01-22",
+        "value": 4091.4823114005612,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-01-15",
+        "value": 3799.8969397725955,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-01-08",
+        "value": 3482.2865833896203,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2024-01-01",
+        "value": 3419.3069173858266,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-12-25",
+        "value": 3712.456087823963,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-12-18",
+        "value": 3379.3764128945145,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-12-11",
+        "value": 3716.9784217511033,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-12-04",
+        "value": 3639.1094855831802,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-11-27",
+        "value": 3706.2423375317444,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-11-20",
+        "value": 3638.6164533827996,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-11-13",
+        "value": 3386.5829186654773,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-11-06",
+        "value": 3402.7506362723575,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-10-30",
+        "value": 3644.381184713532,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-10-23",
+        "value": 3579.4405140753433,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-10-16",
+        "value": 3457.8755856327143,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-10-09",
+        "value": 3756.8664261472145,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-10-02",
+        "value": 3623.2280388684494,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-09-25",
+        "value": 3450.7868193627182,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-09-18",
+        "value": 3850.450511204136,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-09-11",
+        "value": 3695.604723226126,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-09-04",
+        "value": 3578.9549690451604,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-08-28",
+        "value": 3488.8189781583233,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-08-21",
+        "value": 3815.737656768368,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-08-14",
+        "value": 3748.7597580736738,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-08-07",
+        "value": 3725.3929620710574,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-07-31",
+        "value": 3691.6241084432504,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-07-24",
+        "value": 3534.584068588288,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-07-17",
+        "value": 3635.377695871757,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-07-10",
+        "value": 3782.562843965094,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-07-03",
+        "value": 3672.296589016729,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-06-26",
+        "value": 3950.5634580242836,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-06-19",
+        "value": 3799.3482573691253,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-06-12",
+        "value": 3670.6273408156926,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-06-05",
+        "value": 3810.5119991646725,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-05-29",
+        "value": 3633.763204450413,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-05-22",
+        "value": 3944.488569298329,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-05-15",
+        "value": 3642.5315731752044,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-05-08",
+        "value": 3662.7505385194704,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-05-01",
+        "value": 3719.5504593387036,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-04-24",
+        "value": 3926.0130071429207,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-04-17",
+        "value": 3956.67151944295,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-04-10",
+        "value": 3680.642481848317,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-04-03",
+        "value": 3719.726960262625,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-03-27",
+        "value": 3965.5847389042215,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-03-20",
+        "value": 3777.9480325490917,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-03-13",
+        "value": 3985.337595183487,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-03-06",
+        "value": 4043.231143545294,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-02-27",
+        "value": 3812.8592561319997,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-02-20",
+        "value": 4097.043193510731,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-02-13",
+        "value": 4149.217352875615,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-02-06",
+        "value": 4069.291554853801,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-01-30",
+        "value": 3974.5467113551717,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-01-23",
+        "value": 4120.960056185865,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-01-16",
+        "value": 3884.5208542683295,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-01-09",
+        "value": 3374.1708229881892,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2023-01-02",
+        "value": 3408.55420858075,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-12-26",
+        "value": 3424.6889065887985,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-12-19",
+        "value": 3409.382565643687,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-12-12",
+        "value": 3477.8548428363483,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-12-05",
+        "value": 3372.5481728638697,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-11-28",
+        "value": 3570.3893468317315,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-11-21",
+        "value": 3571.0404265531815,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-11-14",
+        "value": 3475.4992566266537,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-11-07",
+        "value": 3519.9999957413215,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-10-31",
+        "value": 3700.02710544614,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-10-24",
+        "value": 3586.9517967532365,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-10-17",
+        "value": 3492.5492306220503,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-10-10",
+        "value": 3466.8114947520703,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-10-03",
+        "value": 3756.1064591750373,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-09-26",
+        "value": 3556.4700188100223,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-09-19",
+        "value": 3458.828454600105,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-09-12",
+        "value": 3676.3884713453144,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-09-05",
+        "value": 3803.810153220439,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-08-29",
+        "value": 3840.436438913632,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-08-22",
+        "value": 3640.63854167488,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-08-15",
+        "value": 3865.2003883270486,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-08-08",
+        "value": 3851.860993274774,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-08-01",
+        "value": 3851.8063746992484,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-07-25",
+        "value": 3869.27858867529,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-07-18",
+        "value": 3626.5206833361945,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-07-11",
+        "value": 3674.3994764405606,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-07-04",
+        "value": 3835.57128348649,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-06-27",
+        "value": 3684.8756829764825,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-06-20",
+        "value": 3724.0562295376158,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-06-13",
+        "value": 3924.9080932468473,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-06-06",
+        "value": 3934.3905458569097,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-05-30",
+        "value": 3649.5207063046064,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-05-23",
+        "value": 3720.019138054346,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-05-16",
+        "value": 3978.8860924495134,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-05-09",
+        "value": 3845.651889883675,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-05-02",
+        "value": 3915.871086704507,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-04-25",
+        "value": 3673.1270359233886,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-04-18",
+        "value": 3844.5672181244336,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-04-11",
+        "value": 3787.5306210107,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-04-04",
+        "value": 3844.1124022741656,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-03-28",
+        "value": 3859.969049599093,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-03-21",
+        "value": 3923.0917910143644,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-03-14",
+        "value": 3778.18054329182,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-03-07",
+        "value": 4054.7504353716204,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-02-28",
+        "value": 4032.2726065087336,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-02-21",
+        "value": 3848.201294248864,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-02-14",
+        "value": 3831.7704572935127,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-02-07",
+        "value": 4135.581461295396,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-01-31",
+        "value": 4119.1341124498185,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-01-24",
+        "value": 3799.1285792302724,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-01-17",
+        "value": 3895.2349207936336,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-01-10",
+        "value": 3554.9874608864893,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2022-01-03",
+        "value": 3600.252987305474,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-12-27",
+        "value": 3655.259824121911,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-12-20",
+        "value": 3670.792678737133,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-12-13",
+        "value": 3390.8829657508318,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-12-06",
+        "value": 3673.0325977541706,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-11-29",
+        "value": 3673.993583274888,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-11-22",
+        "value": 3390.089761941712,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-11-15",
+        "value": 3406.065206335503,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-11-08",
+        "value": 3509.3885138057253,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-11-01",
+        "value": 3615.554569236473,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-10-25",
+        "value": 3788.257024906672,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-10-18",
+        "value": 3789.6299907516373,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-10-11",
+        "value": 3802.751202803029,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-10-04",
+        "value": 3607.490618516498,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-09-27",
+        "value": 3469.4053041263724,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-09-20",
+        "value": 3597.3409005164012,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-09-13",
+        "value": 3594.9607998645934,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-09-06",
+        "value": 3604.787650719167,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-08-30",
+        "value": 3640.545463925044,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-08-23",
+        "value": 3764.888240347954,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-08-16",
+        "value": 3640.5578756483073,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-08-09",
+        "value": 3538.6911221851474,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-08-02",
+        "value": 3872.910639285877,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-07-26",
+        "value": 3712.9042510176096,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-07-19",
+        "value": 3577.5902988627017,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-07-12",
+        "value": 3648.7999846400503,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-07-05",
+        "value": 3835.7491278352218,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-06-28",
+        "value": 3656.910616249322,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-06-21",
+        "value": 3973.945800601217,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-06-14",
+        "value": 3707.942069148287,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-06-07",
+        "value": 3615.1913153182204,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-05-31",
+        "value": 3807.3959372536074,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-05-24",
+        "value": 3657.0522471780923,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-05-17",
+        "value": 3809.058727642777,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-05-10",
+        "value": 3897.0234059965,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-05-03",
+        "value": 3752.51694422923,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-04-26",
+        "value": 3888.53998515203,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-04-19",
+        "value": 3771.3350382710682,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-04-12",
+        "value": 3740.291268681144,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-04-05",
+        "value": 3944.042500223073,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-03-29",
+        "value": 3747.980806042143,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-03-22",
+        "value": 3754.2373663867465,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-03-15",
+        "value": 3748.4372737692183,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-03-08",
+        "value": 4008.229866608867,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-03-01",
+        "value": 3812.526795384414,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-02-22",
+        "value": 4000.870625296402,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-02-15",
+        "value": 3797.6163615025403,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-02-08",
+        "value": 4079.489962120939,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-02-01",
+        "value": 4090.057702494248,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-01-25",
+        "value": 3926.2245367778637,
+        "series": "PET.WDIUPUS2.W"
+      },
+      {
+        "period": "2021-01-18",
+        "value": 3810.6213972196524,
+        "series": "PET.WDIUPUS2.W"
+      }
+    ]
+  }
+}
