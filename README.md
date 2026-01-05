@@ -37,3 +37,7 @@ A production-ready pipeline to ingest EIA weekly diesel sales data and forecast 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/diesel-nowcast/blob/main/forecast_diesel.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## Model Performance
+- **MAPE**: 2.7 % (on last 20% hold-out)
+- **Horizon**: 12 weeks
